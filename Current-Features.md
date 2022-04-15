@@ -8,6 +8,8 @@ Welcome to `JM36_Elements` - a fully working and functional modular script for S
 
 Current (Public/Released) Features include:
 
+ - Last Used Weapon On Your Back
+
  - Cop Mode (Enhanced)
    - Wanted players' **last known by cops** location marked on the map as a yellow radius (does not stick to the player unless you or a cop is following)
    - Players _should_ receive wanted levels for pointing weapons at you
